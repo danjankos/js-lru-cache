@@ -1,0 +1,12 @@
+{
+  "name": "interview-lru-cache",
+  "version": "1.0.0",
+  "private": true,
+  "description": "使用 JavaScript Map 实现固定容量 LRU 缓存",
+  "type": "commonjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node lru-cache.js",
+    "test": "node --test"
+  }
+}
